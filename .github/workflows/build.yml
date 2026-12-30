@@ -1,7 +1,72 @@
 name: Compilar
-on: workflow_dispatch
+on:
+  push:
+    branches: [main]
+    paths: ['proyecto.zip', 'app/**', '.github/workflows/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: compilar
 jobs:
-  nada:
+  apk:
     runs-on: ubuntu-latest
     steps:
-      - run: true
+      - uses: actions/checkout@v4
+      - name: Desempaquetar proyecto
+        run: |
+          [ -f proyecto.zip ] || exit 0
+          unzip -qo proyecto.zip && rm proyecto.zip
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add -A && git commit -qm "Código de la app" && git push
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.9' }
+      - run: gradle :app:assembleRelease --no-daemon --stacktrace
+      - run: cp app/build/outputs/apk/release/app-release.apk tele-la-linea.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: apk, path: tele-la-linea.apk }
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release create v1.${{ github.run_number }} tele-la-linea.apk --target main --title "Tele La Línea 1.${{ github.run_number }}" --notes "APK para Google TV y Fire TV"
+  probar:
+    needs: apk
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: apk }
+      - name: KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Guion
+        run: |
+          cat > p.sh <<'E'
+          C="adb shell screencap -p /sdcard/s.png"
+          K="adb shell input keyevent"
+          f() { $C; adb pull /sdcard/s.png $1.png; }
+          adb install tele-la-linea.apk
+          adb logcat -c
+          adb shell am start -n com.gomantv.telelalinea/.MainActivity
+          sleep 12; f 1
+          $K 20; sleep 1; $K 22; $K 22; sleep 9; f 2
+          $K 23; sleep 12; f 3
+          $K 19; sleep 10; f 4
+          $K 4; sleep 3; adb shell input keyevent --longpress 23; sleep 4; f 5
+          adb logcat -d -b crash > fallos.txt
+          adb logcat -d | grep -iE "telelalinea|ExoPlayerImplInternal|AndroidRuntime" | tail -80 > registro.txt
+          E
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 31
+          target: android-tv
+          arch: x86
+          profile: tv_1080p
+          disable-animations: false
+          script: bash p.sh
+      - name: Guardar capturas
+        if: always()
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          cat fallos.txt registro.txt || true
+          gh release upload v1.${{ github.run_number }} *.png --clobber -R ${{ github.repository }}
