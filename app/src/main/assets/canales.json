@@ -1,0 +1,408 @@
+{
+ "filas": [
+  {
+   "titulo": "Nacionales",
+   "canales": [
+    {
+     "n": "La 1",
+     "u": "https://www.rtve.es/play/videos/directo/la-1/",
+     "app": "rtve",
+     "c": "#1F5FBF"
+    },
+    {
+     "n": "La 2",
+     "u": "https://www.rtve.es/play/videos/directo/la-2/",
+     "app": "rtve",
+     "c": "#2E8B7A"
+    },
+    {
+     "n": "Antena 3",
+     "u": "https://www.atresplayer.com/directos/antena3/",
+     "app": "atresplayer",
+     "c": "#E8590C"
+    },
+    {
+     "n": "Cuatro",
+     "u": "https://www.mediasetinfinity.es/directo/cuatro/",
+     "app": "mediaset",
+     "c": "#D6202B"
+    },
+    {
+     "n": "Telecinco",
+     "u": "https://www.mediasetinfinity.es/directo/telecinco/",
+     "app": "mediaset",
+     "c": "#1C7ED6"
+    },
+    {
+     "n": "laSexta",
+     "u": "https://www.atresplayer.com/directos/lasexta/",
+     "app": "atresplayer",
+     "c": "#5C940D"
+    },
+    {
+     "n": "La Séptima",
+     "u": "https://www.youtube.com/@La_Septima_TV/live",
+     "app": "youtube"
+    },
+    {
+     "n": "TRECE",
+     "u": "https://live-edge-eu-1.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/liveld/index.m3u8",
+     "c": "#C2A011"
+    },
+    {
+     "n": "El Toro TV",
+     "u": "https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8",
+     "c": "#A61E1E"
+    },
+    {
+     "n": "Neox",
+     "u": "https://www.atresplayer.com/directos/neox/",
+     "app": "atresplayer"
+    },
+    {
+     "n": "Nova",
+     "u": "https://www.atresplayer.com/directos/nova/",
+     "app": "atresplayer"
+    },
+    {
+     "n": "Mega",
+     "u": "https://www.atresplayer.com/directos/mega/",
+     "app": "atresplayer"
+    },
+    {
+     "n": "Atreseries",
+     "u": "https://www.atresplayer.com/directos/atreseries/",
+     "app": "atresplayer"
+    },
+    {
+     "n": "FDF",
+     "u": "https://www.mediasetinfinity.es/directo/fdf/",
+     "app": "mediaset"
+    },
+    {
+     "n": "Energy",
+     "u": "https://www.mediasetinfinity.es/directo/energy/",
+     "app": "mediaset"
+    },
+    {
+     "n": "Divinity",
+     "u": "https://www.mediasetinfinity.es/directo/divinity/",
+     "app": "mediaset"
+    },
+    {
+     "n": "Be Mad",
+     "u": "https://www.mediasetinfinity.es/directo/bemad/",
+     "app": "mediaset"
+    },
+    {
+     "n": "Squirrel",
+     "u": "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8"
+    },
+    {
+     "n": "Squirrel Dos",
+     "u": "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8"
+    },
+    {
+     "n": "BOM Cine",
+     "u": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8"
+    }
+   ]
+  },
+  {
+   "titulo": "Andalucía",
+   "canales": [
+    {
+     "n": "Canal Sur",
+     "u": "https://live-24-canalsur.interactvty.pro/9bb0f4edcb8946e79f5017ddca6c02b0/74cdbd1b401a7598ab8f3e9b5652c9909daa60dd4f6f96f28396a3f1cfd926f2.m3u8",
+     "c": "#0B7A3E"
+    },
+    {
+     "n": "Canal Sur 2",
+     "u": "https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8",
+     "c": "#2B8A3E"
+    },
+    {
+     "n": "Canal Sur Más Noticias",
+     "u": "https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8",
+     "c": "#1B6E53"
+    },
+    {
+     "n": "Andalucía Cocina",
+     "u": "https://cloud.fastchannel.es/mic/manifiest/hls/acocina/acocina.m3u8"
+    },
+    {
+     "n": "Onda Cádiz",
+     "u": "https://ondacadiztv.es:30443/octv/directo_multi/playlist.m3u8"
+    },
+    {
+     "n": "7TV Cádiz",
+     "u": "https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8"
+    },
+    {
+     "n": "7TV Andalucía",
+     "u": "https://especial7tv.gestec-video.com/hls/regional.m3u8"
+    },
+    {
+     "n": "7TV Sevilla",
+     "u": "https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8"
+    },
+    {
+     "n": "Estepona TV",
+     "u": "https://cloudvideo.servers10.com:8081/8022/index.m3u8"
+    },
+    {
+     "n": "Fuengirola TV",
+     "u": "https://streaming004.gestec-video.com/hls/FTV.m3u8"
+    },
+    {
+     "n": "PTV Málaga",
+     "u": "https://streamer.zapitv.com/PTV-malaga/index.m3u8"
+    },
+    {
+     "n": "PTV Sevilla",
+     "u": "https://streamer.zapitv.com/PTV_sevilla/index.m3u8"
+    },
+    {
+     "n": "PTV Córdoba",
+     "u": "https://streamer.zapitv.com/PTV_CORDOBA/index.m3u8"
+    },
+    {
+     "n": "PTV Granada",
+     "u": "https://streamer.zapitv.com/PTV-granada/index.m3u8"
+    },
+    {
+     "n": "TG7 Granada",
+     "u": "https://flu-01.hucame.es/TG7/index.fmp4.m3u8"
+    },
+    {
+     "n": "Interalmería TV",
+     "u": "https://interalmeria.tv/directo/live.m3u8"
+    },
+    {
+     "n": "Almería 24h",
+     "u": "https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8"
+    },
+    {
+     "n": "Costa Noroeste TV",
+     "u": "https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8"
+    },
+    {
+     "n": "7TV Jaén",
+     "u": "https://streaming004.gestec-video.com/hls/7TVJAEN.m3u8"
+    },
+    {
+     "n": "Diez TV Úbeda",
+     "u": "https://streaming.cloud.innovasur.es/mmj/index.m3u8"
+    }
+   ]
+  },
+  {
+   "titulo": "Noticias",
+   "canales": [
+    {
+     "n": "24 Horas",
+     "u": "https://www.rtve.es/play/videos/directo/24h/",
+     "app": "rtve",
+     "c": "#B02A37"
+    },
+    {
+     "n": "Negocios TV",
+     "u": "https://streaming013.gestec-video.com/hls/negociostv.m3u8"
+    },
+    {
+     "n": "3CatInfo",
+     "u": "https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8"
+    },
+    {
+     "n": "Extremadura N24",
+     "u": "https://dsdhx5k1zli7y.cloudfront.net/wct-73d928aa-5bc9-408c-97c6-61d898009440/continuous/41fa7b5f-29f3-4b34-8dee-a68fa27a7080/index.m3u8"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://www.youtube.com/channel/UCyoGb3SMlTlB8CLGVH4c8Rw/live",
+     "app": "youtube"
+    },
+    {
+     "n": "FRANCE 24 Español",
+     "u": "https://www.youtube.com/@France24_es/live",
+     "app": "youtube"
+    },
+    {
+     "n": "DW Español",
+     "u": "https://www.youtube.com/@dwespanol/live",
+     "app": "youtube"
+    },
+    {
+     "n": "Sky News",
+     "u": "https://www.youtube.com/@SkyNews/live",
+     "app": "youtube"
+    }
+   ]
+  },
+  {
+   "titulo": "Deportes",
+   "canales": [
+    {
+     "n": "Teledeporte",
+     "u": "https://www.rtve.es/play/videos/directo/tdp/",
+     "app": "rtve",
+     "c": "#C77700"
+    },
+    {
+     "n": "Real Madrid TV",
+     "u": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
+     "c": "#3B4A8C"
+    },
+    {
+     "n": "Esport 3",
+     "u": "https://directes-tv-cat.3catdirectes.cat/live-origin/esport3-hls/master.m3u8"
+    },
+    {
+     "n": "ETB Deportes",
+     "u": "https://cdn1.etbon.eus/oc1/index.m3u8"
+    },
+    {
+     "n": "ETB Deportes 2",
+     "u": "https://cdn1.etbon.eus/oc2/index.m3u8"
+    },
+    {
+     "n": "Extremadura Toros",
+     "u": "https://cdn-canalextremadura.watchity.net/fast1/master.m3u8"
+    },
+    {
+     "n": "Nautical Channel",
+     "u": "https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8"
+    },
+    {
+     "n": "Horse TV",
+     "u": "https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8"
+    }
+   ]
+  },
+  {
+   "titulo": "Infantil",
+   "canales": [
+    {
+     "n": "Clan",
+     "u": "https://www.rtve.es/play/videos/directo/clan/",
+     "app": "rtve",
+     "c": "#E0A100"
+    },
+    {
+     "n": "Boing",
+     "u": "https://www.mediasetinfinity.es/directo/boing/",
+     "app": "mediaset",
+     "c": "#0C8599"
+    },
+    {
+     "n": "Kidz",
+     "u": "https://www.atresplayer.com/directos/canal-kidz/",
+     "app": "atresplayer"
+    },
+    {
+     "n": "SX3",
+     "u": "https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8"
+    },
+    {
+     "n": "Extremadura Infantil",
+     "u": "https://cdn-canalextremadura.watchity.net/fast2/master.m3u8"
+    },
+    {
+     "n": "TVG Xabarín",
+     "u": "https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "titulo": "Música",
+   "canales": [
+    {
+     "n": "SOL Música",
+     "u": "https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8"
+    },
+    {
+     "n": "Activa TV",
+     "u": "https://streamtv1.serviciospararadios.es/hls/activatv/index.m3u8"
+    },
+    {
+     "n": "Euro Indie Music",
+     "u": "https://57068da1deb21.streamlock.net/euroindiemusic/euroindiemusic/playlist.m3u8"
+    },
+    {
+     "n": "Cadena Elite TV",
+     "u": "https://cloudvideo.servers10.com:8081/8004/index.m3u8"
+    }
+   ]
+  },
+  {
+   "titulo": "Otras autonómicas",
+   "canales": [
+    {
+     "n": "Canal Extremadura",
+     "u": "https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8"
+    },
+    {
+     "n": "TVG",
+     "u": "https://crtvg-europa.flumotion.cloud/playlist.m3u8"
+    },
+    {
+     "n": "TVG 2",
+     "u": "https://crtvg-tvg2.flumotion.cloud/playlist.m3u8"
+    },
+    {
+     "n": "ETB 1",
+     "u": "https://cdn1.etbon.eus/etb1/index.m3u8"
+    },
+    {
+     "n": "ETB 2",
+     "u": "https://cdn1.etbon.eus/etb2/index.m3u8"
+    },
+    {
+     "n": "TV3",
+     "u": "https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8"
+    },
+    {
+     "n": "33",
+     "u": "https://directes-tv-es.3catdirectes.cat/live-origin/c33-super3-hls/master.m3u8"
+    },
+    {
+     "n": "Bon Dia TV",
+     "u": "https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8"
+    },
+    {
+     "n": "La 8 Mediterráneo",
+     "u": "https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8"
+    },
+    {
+     "n": "Distrito TV",
+     "u": "https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8"
+    },
+    {
+     "n": "Es tu tele",
+     "u": "https://cloud.fastchannel.es/normalizator/output/estutele/hls/estutele.m3u8"
+    },
+    {
+     "n": "IB3",
+     "u": "https://www.youtube.com/channel/UCff_CBVJDTHP4wOHPjP5BMg/live",
+     "app": "youtube"
+    },
+    {
+     "n": "RTV Mogán",
+     "u": "https://cloudvideo.servers10.com:8081/8028/index.m3u8"
+    },
+    {
+     "n": "Lancelot TV",
+     "u": "https://live.lancelot.tv/directo/lancelot.television/1_2/index.m3u8"
+    },
+    {
+     "n": "Canal 1 Mar Menor",
+     "u": "https://directo.tuwebtv.es/canal1.m3u8"
+    },
+    {
+     "n": "TV Hellín",
+     "u": "https://5940924978228.streamlock.net/directohellin/directohellin/playlist.m3u8"
+    }
+   ]
+  }
+ ]
+}
